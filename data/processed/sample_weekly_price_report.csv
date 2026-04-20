@@ -1,0 +1,4 @@
+product_name,latest_price,weekly_min_price,weekly_max_price,weekly_avg_price,weekly_change,weekly_change_percent,weekly_price_std,observations,window_start,window_end,last_seen
+Laptop Pro 14,1299.99,1249.99,1299.99,1274.99,50.0,4.0,20.41,4,2026-04-10 00:00:00+00:00,2026-04-17 00:00:00+00:00,2026-04-16 10:00:00+00:00
+Noise Cancelling Headphones,189.0,179.0,199.0,187.0,-10.0,-5.03,7.07,5,2026-04-10 00:00:00+00:00,2026-04-17 00:00:00+00:00,2026-04-17 09:30:00+00:00
+Smartphone X,799.0,789.0,829.0,808.75,-20.0,-2.44,14.79,4,2026-04-10 00:00:00+00:00,2026-04-17 00:00:00+00:00,2026-04-17 14:15:00+00:00

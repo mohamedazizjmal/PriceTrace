@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-04-20T12:00:00+00:00",
+  "total_price_records": 428,
+  "tracked_products": 12,
+  "latest_scrape_at": "2026-04-20T08:59:12+00:00",
+  "date_span_days": 45,
+  "total_pipeline_runs": 60,
+  "pipeline_success_rate_percent": 91.67,
+  "avg_inserts_per_run": 11.42,
+  "avg_errors_per_run": 0.33,
+  "total_audit_events": 27,
+  "warning_events": 19,
+  "error_events": 8,
+  "blocked_request_events": 3
+}

@@ -1,0 +1,50 @@
+{
+  "generated_at_utc": "2026-04-20T17:06:55.940095+00:00",
+  "overall_pass": false,
+  "integrity": {
+    "pass": true,
+    "message": "ok",
+    "db_path": "C:\\Users\\azizj\\AppData\\Local\\Temp\\pytest-of-azizj\\pytest-40\\test_run_project_doctor_fails_0\\tracker.db"
+  },
+  "quality": {
+    "pass": false,
+    "generated_at_utc": "2026-04-20T17:06:55.940095+00:00",
+    "reliability": {
+      "pass": false,
+      "total_runs": 1,
+      "success_rate_percent": 100.0,
+      "avg_errors_per_run": 0.0,
+      "min_success_rate_threshold": 101.0,
+      "max_avg_errors_threshold": 1.0,
+      "min_runs_threshold": 5,
+      "reasons": [
+        "Insufficient runs for evaluation: 1 < required minimum 5.",
+        "Success rate 100.00% is below threshold 101.00%."
+      ]
+    },
+    "freshness": {
+      "pass": true,
+      "total_records": 1,
+      "latest_scrape_at": "2026-04-20T17:06:55.086015+00:00",
+      "data_age_hours": 0.0,
+      "max_age_hours_threshold": 26.0,
+      "min_records_threshold": 1,
+      "reference_time": "2026-04-20T17:06:55.939187+00:00",
+      "reasons": []
+    },
+    "failure_reasons": [
+      "reliability: Insufficient runs for evaluation: 1 < required minimum 5.",
+      "reliability: Success rate 100.00% is below threshold 101.00%."
+    ]
+  },
+  "tests": {
+    "pass": true,
+    "exit_code": 0,
+    "output": "Skipped pytest by configuration."
+  },
+  "target_validation": {
+    "enabled": false,
+    "pass": true,
+    "summary": null
+  }
+}

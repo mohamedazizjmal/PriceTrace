@@ -1,0 +1,254 @@
+[
+  {
+    "product_url": "https://www.shoprootscience.com/shop/firm-peptide-serum",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/arctic-c-vitamin-c-serum",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/bare-face-serum",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/botanic-a-bakuchiol-retinol-alternative",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/bright-eye-serum",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/cleanse-face-cleanser",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/detox-face-mask",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/gift-card",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/polish-face-exfoliant",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/reborn-face-mask",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/restore-face-serum",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/sample-kit",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/tonic-face-toner",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  },
+  {
+    "product_url": "https://www.shoprootscience.com/shop/youth-face-serum",
+    "title_selector": "h1.product_title",
+    "price_selector": "p.price .woocommerce-Price-amount",
+    "title_fallback_selectors": [
+      "h1.product_title.entry-title",
+      "h1.entry-title",
+      "h1"
+    ],
+    "price_fallback_selectors": [
+      "p.price ins .woocommerce-Price-amount",
+      "p.price > span.woocommerce-Price-amount",
+      "span.woocommerce-Price-amount",
+      "p.price"
+    ],
+    "currency": "USD",
+    "price_locale": "en_US"
+  }
+]

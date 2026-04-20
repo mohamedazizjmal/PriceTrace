@@ -1,0 +1,10 @@
+{
+  "generated_at_utc": "2026-04-20T17:15:40.453304+00:00",
+  "db_path": "C:\\Users\\azizj\\Desktop\\webscra_ecommm\\data\\price_tracker.sqlite3",
+  "quality_pass": true,
+  "outputs": {
+    "weekly_report_csv": "C:\\Users\\azizj\\Desktop\\webscra_ecommm\\data\\processed\\weekly_price_report_20260420_171540.csv",
+    "project_metrics_json": "C:\\Users\\azizj\\Desktop\\webscra_ecommm\\data\\processed\\project_metrics_20260420_171540.json",
+    "quality_gates_json": "C:\\Users\\azizj\\Desktop\\webscra_ecommm\\data\\processed\\quality_gates_20260420_171540.json"
+  }
+}

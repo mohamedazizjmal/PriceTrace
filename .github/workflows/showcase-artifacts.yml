@@ -1,0 +1,57 @@
+name: Showcase Artifacts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 8 * * 1"
+
+jobs:
+  build-showcase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate showcase artifacts
+        run: |
+          mkdir -p artifacts/showcase
+          python scripts/run_end_to_end_showcase.py \
+            --skip-tests \
+            --db-path data/price_tracker.sqlite3 \
+            --output-dir artifacts/showcase \
+            --demo-days 30 \
+            --demo-products 5 \
+            --min-success-rate 50 \
+            --max-avg-errors 1.0 \
+            --min-runs 1 \
+            --max-age-hours 72 \
+            --min-records 1 \
+            --json > artifacts/showcase/showcase_result.json
+
+      - name: Generate README snapshot preview
+        run: |
+          cp README.md artifacts/showcase/README_snapshot.md
+          python scripts/update_readme_results.py \
+            --db-path data/price_tracker.sqlite3 \
+            --readme-path artifacts/showcase/README_snapshot.md \
+            --min-success-rate 50 \
+            --max-avg-errors 1.0 \
+            --min-runs 1 \
+            --max-age-hours 72 \
+            --min-records 1
+
+      - name: Upload showcase artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: showcase-artifacts
+          path: artifacts/showcase
