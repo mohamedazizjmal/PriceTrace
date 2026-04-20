@@ -11,6 +11,7 @@ env/
 *.db
 *.sqlite
 *.sqlite3
+data/processed/project_doctor_report_*.json
 
 # Tooling
 .pytest_cache/
